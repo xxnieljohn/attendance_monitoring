@@ -1,0 +1,107 @@
+/* Define the new UCC color theme */
+:root {
+  --ucc-green-primary: #388e3c;
+  --ucc-green-dark: #2e7d32;
+  --ucc-orange: #ff7043;
+  --ucc-white: #ffffff;
+  --ucc-light-gray: #f8f9fa;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+#ucc-logo {
+  height: 40px;
+  margin-right: 15px;
+}
+.nav-title {
+  font-weight: 600;
+  font-size: 1.4rem;
+  color: var(--ucc-white); /* Changed to white */
+}
+.login-btn {
+  background-color: var(--ucc-white);
+  border: none;
+  color: var(--ucc-green-primary);
+  padding: 8px 20px;
+  border-radius: 5px;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+.login-btn:hover {
+  background-color: var(--ucc-light-gray);
+  transform: translateY(-2px);
+}
+.modal-header {
+  background-color: var(--ucc-green-dark); /* Changed to dark green */
+  color: var(--ucc-white);
+}
+.nav-tabs .nav-link {
+  color: var(--ucc-green-primary); /* Changed to green */
+}
+.nav-tabs .nav-link.active {
+  color: var(--ucc-green-primary);
+  font-weight: bold;
+  border-bottom: 3px solid var(--ucc-green-primary); /* Changed to green */
+}
+.form-control:focus {
+  border-color: var(--ucc-green-primary); /* Changed to green */
+  box-shadow: 0 0 0 0.25rem rgba(56, 142, 60, 0.25); /* Changed to green */
+}
+.invalid-feedback {
+  display: block;
+}
+body {
+  background-color: var(--ucc-white);
+  padding-top: 80px;
+}
+.hero-section {
+  background: linear-gradient(rgba(56, 142, 60, 0.8), rgba(56, 142, 60, 0.8)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80");
+  background-size: cover;
+  background-position: center;
+  color: var(--ucc-white);
+  padding: 100px 0;
+  text-align: center;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+.features-section {
+  padding: 60px 0;
+}
+.feature-card {
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  transition: transform 0.3s;
+  height: 100%;
+}
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--ucc-green-primary); /* Changed to green */
+  margin-bottom: 20px;
+}
+footer {
+  background-color: var(--ucc-green-dark); /* Changed to dark green */
+  color: var(--ucc-white);
+  padding: 30px 0;
+  margin-top: 60px;
+}
+.btn-green-primary {
+  background-color: var(--ucc-green-primary);
+  color: var(--ucc-white);
+  border: none;
+}
+.btn-green-primary:hover {
+  background-color: var(--ucc-green-dark);
+  color: var(--ucc-white);
+}
+.navbar-custom {
+  background-color: var(--ucc-green-primary) !important;
+}
